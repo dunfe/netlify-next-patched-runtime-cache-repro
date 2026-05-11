@@ -1,0 +1,26 @@
+{
+  "name": "netlify-next-patched-runtime-cache-repro",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "prebuild": "node scripts/simulate-contentful-build.js",
+    "build": "next build",
+    "dev": "next dev",
+    "start": "next start",
+    "netlify:build": "netlify build",
+    "netlify:dev": "netlify dev"
+  },
+  "dependencies": {
+    "@netlify/plugin-nextjs": "file:vendor/netlify-plugin-nextjs-5.15.11-rsc-auth-vary.tgz",
+    "next": "14.2.35",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^19.0.1",
+    "@types/react-dom": "^19.0.1",
+    "netlify-cli": "latest",
+    "typescript": "^5.7.2"
+  }
+}
